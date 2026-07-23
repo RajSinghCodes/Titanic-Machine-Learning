@@ -1,0 +1,4 @@
+# Ignore heavy data and model files
+*.csv
+*.pkl
+.ipynb_checkpoints/
